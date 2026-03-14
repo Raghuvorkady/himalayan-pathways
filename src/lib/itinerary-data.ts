@@ -49,18 +49,18 @@ export const itineraryData: ItineraryDay[] = [
     title: 'Tawang Local Excursion',
     description: 'Bumla Pass, Madhuri Lake, PT Tso Lake, Giant Buddha, Market, and War Memorial.',
     googleMapsLink:
-      'https://www.google.com/maps/dir/Tawang,+Arunachal+Pradesh/PT+Tso+Lake,+Tawang,+Arunachal+Pradesh/Sangetsar+Lake+(Madhuri+Lake),+Tawang,+Arunachal+Pradesh/Tawang,+Arunachal+Pradesh/',
+      'https://www.google.com/maps/dir/Tawang,+Arunachal+Pradesh/Bum+La+Pass/Sangetsar+Lake/Pankang+Teng+Tso+Lake/Tawang,+Arunachal+Pradesh/',
     googleMapsLink2:
       'https://www.google.com/maps/dir/Tawang,+Arunachal+Pradesh/Giant+Buddha+Statue,+Tawang,+Arunachal+Pradesh/Tawang+War+Memorial,+Tawang,+Arunachal+Pradesh/Tawang+Market,+Tawang,+Arunachal+Pradesh/Tawang,+Arunachal+Pradesh/',
     note: 'Excursion includes Bumla Pass (Indo-China Border), Madhuri Lake, PTso Lake. Evening: Light & Sound Show at Tawang War Memorial. Maps may not show the full road to Bumla Pass.',
     locations: [
       { name: 'Tawang', coords: [27.5861, 91.869] },
-      { name: 'PT Tso Lake', coords: [27.65, 91.88] },
-      { name: 'Sangetsar (Madhuri) Lake', coords: [27.7, 91.95] },
       { name: 'Bumla Pass', coords: [27.71, 91.88] },
+      { name: 'Sangetsar (Madhuri) Lake', coords: [27.7, 91.95] },
+      { name: 'PT Tso Lake', coords: [27.65, 91.88] },
       { name: 'Giant Buddha Statue', coords: [27.583, 91.862] },
-      { name: 'Tawang War Memorial', coords: [27.581, 91.87] },
       { name: 'Tawang Market', coords: [27.585, 91.865] },
+      { name: 'Tawang War Memorial', coords: [27.581, 91.87] },
     ],
   },
   {
