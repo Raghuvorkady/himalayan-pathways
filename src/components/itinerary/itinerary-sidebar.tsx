@@ -29,7 +29,7 @@ export function ItinerarySidebar({
         <div className="flex items-center space-x-3 mb-2">
           <Map className="w-6 h-6 text-primary-foreground/80" />
           <h1 className="text-xl font-bold tracking-tight">
-            Himalayan Pathways
+            Tawang Trip
           </h1>
         </div>
         <p className="text-primary-foreground/80 text-sm">

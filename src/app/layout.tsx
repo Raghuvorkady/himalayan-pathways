@@ -4,7 +4,7 @@ import { Toaster } from '@/components/ui/toaster';
 import './leaflet.css';
 
 export const metadata: Metadata = {
-  title: 'Himalayan Pathways',
+  title: 'Tawang Trip',
   description:
     'An interactive itinerary for a 6-day journey from Guwahati to Tawang and back.',
 };
