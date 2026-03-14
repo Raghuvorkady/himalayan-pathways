@@ -5,9 +5,9 @@ import {
   Navigation,
   Info,
   ArrowRight,
-  Snowflake,
-  Wind,
-  Layers,
+  MountainSnow,
+  Cloud,
+  CloudSun,
 } from 'lucide-react';
 import type { ItineraryDay } from '@/lib/itinerary-data';
 import { AiSummary } from './ai-summary';
@@ -27,9 +27,9 @@ interface ItinerarySidebarProps {
 }
 
 const iconMap = {
-  Snowflake: Snowflake,
-  Wind: Wind,
-  Layers: Layers,
+  MountainSnow: MountainSnow,
+  Cloud: Cloud,
+  CloudSun: CloudSun,
 };
 
 export function ItinerarySidebar({
