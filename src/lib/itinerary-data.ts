@@ -11,6 +11,10 @@ export type ItineraryDay = {
   googleMapsLink2?: string;
   note: string;
   locations: Location[];
+  weatherSuggestion: {
+    icon: 'Snowflake' | 'Layers' | 'Wind';
+    text: string;
+  };
 };
 
 export const itineraryData: ItineraryDay[] = [
@@ -28,6 +32,10 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Nag Mandir', coords: [27.15, 92.68] },
       { name: 'Dirang', coords: [27.3592, 92.2353] },
     ],
+    weatherSuggestion: {
+      icon: 'Wind',
+      text: 'Cool & breezy. A light jacket is recommended.',
+    },
   },
   {
     day: 2,
@@ -43,6 +51,10 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Jang/Nuranang Falls', coords: [27.58, 91.98] },
       { name: 'Tawang', coords: [27.5861, 91.869] },
     ],
+    weatherSuggestion: {
+      icon: 'Snowflake',
+      text: 'Freezing temperatures and snow. Heavy winter clothing is essential.',
+    },
   },
   {
     day: 3,
@@ -62,6 +74,10 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Tawang Market', coords: [27.585, 91.865] },
       { name: 'Tawang War Memorial', coords: [27.581, 91.87] },
     ],
+    weatherSuggestion: {
+      icon: 'Snowflake',
+      text: 'Very cold, especially at high altitudes like Bumla Pass. Pack your warmest gear.',
+    },
   },
   {
     day: 4,
@@ -77,6 +93,10 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Sela Tunnel/Pass', coords: [27.5, 92.05] },
       { name: 'Dirang', coords: [27.3592, 92.2353] },
     ],
+    weatherSuggestion: {
+      icon: 'Snowflake',
+      text: 'Cold day with temperatures around freezing. Winter wear is necessary.',
+    },
   },
   {
     day: 5,
@@ -93,6 +113,10 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Sheep Farm', coords: [27.41, 92.29] },
       { name: 'Dirang Market', coords: [27.365, 92.235] },
     ],
+    weatherSuggestion: {
+      icon: 'Layers',
+      text: 'Mixed conditions from freezing to mild. Layering your clothes is key.',
+    },
   },
   {
     day: 6,
@@ -106,5 +130,9 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Shergaon (Hanging Bridge)', coords: [27.15, 92.25] },
       { name: 'Guwahati', coords: [26.1445, 91.7362] },
     ],
+    weatherSuggestion: {
+      icon: 'Wind',
+      text: 'Pleasantly cool. A light jacket or sweater should be comfortable.',
+    },
   },
 ];
