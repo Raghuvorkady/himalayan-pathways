@@ -65,6 +65,10 @@ export default {
           border: 'hsl(var(--sidebar-border))',
           ring: 'hsl(var(--sidebar-ring))',
         },
+        titlecard: {
+          DEFAULT: 'hsl(var(--title-card))',
+          foreground: 'hsl(var(--title-card-foreground))',
+        },
       },
       borderRadius: {
         lg: 'var(--radius)',

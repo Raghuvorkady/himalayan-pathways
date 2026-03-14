@@ -25,14 +25,14 @@ export function ItinerarySidebar({
 }: ItinerarySidebarProps) {
   return (
     <div className="w-full md:w-[400px] lg:w-[450px] bg-card h-[50vh] md:h-screen shadow-xl z-10 flex flex-col overflow-hidden border-r border-border shrink-0">
-      <div className="bg-primary text-primary-foreground p-6 shadow-md shrink-0">
+      <div className="bg-titlecard text-titlecard-foreground p-6 shadow-md shrink-0">
         <div className="flex items-center space-x-3 mb-2">
-          <Map className="w-6 h-6 text-primary-foreground/80" />
+          <Map className="w-6 h-6 text-titlecard-foreground/80" />
           <h1 className="text-xl font-bold tracking-tight">
             Tawang Trip
           </h1>
         </div>
-        <p className="text-primary-foreground/80 text-sm">
+        <p className="text-titlecard-foreground/80 text-sm">
           6 Days • Guwahati to Tawang & Back
         </p>
       </div>
@@ -109,7 +109,7 @@ export function ItinerarySidebar({
                     </p>
                   </div>
 
-                  <Button asChild className="w-full">
+                  <Button asChild className="w-full bg-titlecard text-titlecard-foreground hover:bg-titlecard/90">
                     <a
                       href={day.googleMapsLink}
                       target="_blank"

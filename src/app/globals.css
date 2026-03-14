@@ -10,7 +10,7 @@
     --card-foreground: 215 14% 34%;
     --popover: 0 0% 100%;
     --popover-foreground: 215 14% 34%;
-    --primary: 221 83% 53%;
+    --primary: 222 79% 58%;
     --primary-foreground: 210 40% 98%;
     --secondary: 197 25% 90%;
     --secondary-foreground: 215 14% 34%;
@@ -37,6 +37,8 @@
     --sidebar-accent-foreground: 240 5.9% 10%;
     --sidebar-border: 220 13% 91%;
     --sidebar-ring: 221 83% 53%;
+    --title-card: 222 47% 11%;
+    --title-card-foreground: 210 40% 98%;
   }
   .dark {
     --background: 222 47% 11%;
@@ -71,6 +73,8 @@
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+    --title-card: 222 47% 11%;
+    --title-card-foreground: 210 40% 98%;
   }
 }
 
