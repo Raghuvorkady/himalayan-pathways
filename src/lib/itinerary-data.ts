@@ -12,7 +12,7 @@ export type ItineraryDay = {
   note: string;
   locations: Location[];
   weatherSuggestion: {
-    icon: 'MountainSnow' | 'CloudSun' | 'Cloud';
+    emoji: string;
     text: string;
   };
 };
@@ -33,7 +33,7 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Dirang', coords: [27.3592, 92.2353] },
     ],
     weatherSuggestion: {
-      icon: 'Cloud',
+      emoji: '🌬️',
       text: 'Cool & breezy. A light jacket is recommended.',
     },
   },
@@ -52,7 +52,7 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Tawang', coords: [27.5861, 91.869] },
     ],
     weatherSuggestion: {
-      icon: 'MountainSnow',
+      emoji: '🥶',
       text: 'Freezing temperatures and snow. Heavy winter clothing is essential.',
     },
   },
@@ -75,7 +75,7 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Tawang War Memorial', coords: [27.581, 91.87] },
     ],
     weatherSuggestion: {
-      icon: 'MountainSnow',
+      emoji: '🥶',
       text: 'Very cold, especially at high altitudes like Bumla Pass. Pack your warmest gear.',
     },
   },
@@ -94,7 +94,7 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Dirang', coords: [27.3592, 92.2353] },
     ],
     weatherSuggestion: {
-      icon: 'MountainSnow',
+      emoji: '🥶',
       text: 'Cold day with temperatures around freezing. Winter wear is necessary.',
     },
   },
@@ -114,7 +114,7 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Dirang Market', coords: [27.365, 92.235] },
     ],
     weatherSuggestion: {
-      icon: 'CloudSun',
+      emoji: '🧥',
       text: 'Mixed conditions from freezing to mild. Layering your clothes is key.',
     },
   },
@@ -131,7 +131,7 @@ export const itineraryData: ItineraryDay[] = [
       { name: 'Guwahati', coords: [26.1445, 91.7362] },
     ],
     weatherSuggestion: {
-      icon: 'Cloud',
+      emoji: '🌬️',
       text: 'Pleasantly cool. A light jacket or sweater should be comfortable.',
     },
   },

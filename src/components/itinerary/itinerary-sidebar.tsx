@@ -5,9 +5,6 @@ import {
   Navigation,
   Info,
   ArrowRight,
-  MountainSnow,
-  Cloud,
-  CloudSun,
 } from 'lucide-react';
 import type { ItineraryDay } from '@/lib/itinerary-data';
 import { AiSummary } from './ai-summary';
@@ -25,12 +22,6 @@ interface ItinerarySidebarProps {
   onSelectDay: (day: number) => void;
   activeDayData?: ItineraryDay;
 }
-
-const iconMap = {
-  MountainSnow: MountainSnow,
-  Cloud: Cloud,
-  CloudSun: CloudSun,
-};
 
 export function ItinerarySidebar({
   itineraryData,
@@ -55,9 +46,6 @@ export function ItinerarySidebar({
       <TooltipProvider>
         <div className="flex-1 overflow-y-auto p-4 space-y-3">
           {itineraryData.map((day) => {
-            const Icon =
-              day.weatherSuggestion &&
-              iconMap[day.weatherSuggestion.icon as keyof typeof iconMap];
             return (
               <div
                 key={day.day}
@@ -95,10 +83,10 @@ export function ItinerarySidebar({
                       >
                         {day.title}
                       </h3>
-                      {Icon && (
+                      {day.weatherSuggestion && (
                         <Tooltip>
                           <TooltipTrigger>
-                            <Icon className="h-5 w-5 text-muted-foreground" />
+                            <span className="text-xl">{day.weatherSuggestion.emoji}</span>
                           </TooltipTrigger>
                           <TooltipContent>
                             <p>{day.weatherSuggestion.text}</p>
