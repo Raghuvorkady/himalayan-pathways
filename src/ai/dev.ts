@@ -1,1 +1,5 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/itinerary-note-enhancer-flow.ts';
+import '@/ai/flows/daily-itinerary-summary.ts';
