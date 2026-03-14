@@ -10,7 +10,7 @@
     --card-foreground: 215 14% 34%;
     --popover: 0 0% 100%;
     --popover-foreground: 215 14% 34%;
-    --primary: 217 91% 60%;
+    --primary: 221 83% 53%;
     --primary-foreground: 210 40% 98%;
     --secondary: 197 25% 90%;
     --secondary-foreground: 215 14% 34%;
@@ -22,7 +22,7 @@
     --destructive-foreground: 0 0% 98%;
     --border: 197 20% 88%;
     --input: 197 20% 88%;
-    --ring: 217 91% 60%;
+    --ring: 221 83% 53%;
     --chart-1: 12 76% 61%;
     --chart-2: 173 58% 39%;
     --chart-3: 197 37% 24%;
@@ -36,7 +36,7 @@
     --sidebar-accent: 240 4.8% 95.9%;
     --sidebar-accent-foreground: 240 5.9% 10%;
     --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-ring: 221 83% 53%;
   }
   .dark {
     --background: 222 47% 11%;
